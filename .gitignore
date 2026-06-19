@@ -1,0 +1,10 @@
+node_modules/
+dist/
+android/
+.env
+.env.local
+*.keystore
+*.jks
+*.p12
+.DS_Store
+*.local
